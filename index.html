@@ -1,122 +1,283 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-	<title>Первая Верстка</title>
-	<link rel="stylesheet" type="text/css" href="\css\style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101110">
+  <meta name="description" content="Alexey Biryukov — cinematographer. Selected films and visual stories.">
+  <title>Alexey Biryukov — Cinematographer</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script src="theme.js?v=20261026-redesign-1"></script>
+  <link rel="stylesheet" href="styles.css?v=20261027-sticky-1">
+  <script src="script.js?v=20261027-clean-1" defer></script>
 </head>
 <body>
-	<header>
-		<div class="container">
-			<div class="heading clearfix">
-			<img src="img/logo.png" alt="Голден" class="logo">
-				<nav>
-					<ul class="menu">
-						<li>
-							<a href="#">Home</a>
-						</li>
-						<li>
-							<a href="#">Services</a>
-						</li>
-						<li>
-							<a href="#">Portfolio</a>
-						</li>
-						<li>
-							<a href="#">About</a>
-						</li>
-						<li>
-							<a href="#">Contact</a>
-						</li>
-					</ul>
-				</nav>
-			</div>
-			<div class="titles">
-				<div class="titles_first">
-					Welcome To Our Studio!
-				</div>
-				<h1>
-					It’s nice to Meet you
-				</h1>
-			</div>
-			<a href="#" class="button">Tell Me More</a>	
-		</div>	
-	</header>
-	<section id="Services">
-		<div class="container">
-			<div class="title">
-				<h2>
-					Services
-				</h2>
-				<p>
-					Proin iaculis purus consequat sem cure. 
-				</p>
-			</div>
-			<div class="services clearfix">
-				<div class="services_item">
-					<img src="img/icon1.png" alt="Услуга">
-					<h3>E-Commerce</h3>
-					<p>Proin iaculis purus consequat sem cure 
-digni ssim. Donec porttitora entum suscipit 
-aenean rhoncus posuere odio in tincidunt.</p>
-				</div>
-				<div class="services_item">
-					<img src="img/icon2.png" alt="">
-					<h3>Responsive Web</h3>
-					<p>Proin iaculis purus consequat sem cure 
-digni ssim. Donec porttitora entum suscipit 
-aenean rhoncus posuere odio in tincidunt.</p>
-				</div>
-				<div class="services_item">
-					<img src="img/icon3.png" alt="">
-					<h3>Web Security</h3>
-					<p>Proin iaculis purus consequat sem cure 
-digni ssim. Donec porttitora entum suscipit 
-aenean rhoncus posuere odio in tincidunt.</p>
-				</div>
-				
-			</div>
-	</section>	
-	<section id="Portfolio">
-		<div class="container">
-			<div class="title">
-				<h2>
-					Our portfolio
-				</h2>
-				<p>
-					Proin iaculis purus consequat sem cure.  
-				</p>
-			</div>
-			<div class="works clearfix">
-				<img src="img/img1.jpg" alt="work">
-				<img src="img/img2.jpg" alt="work">
-				<img src="img/img3.jpg" alt="work">
-			</div>
-		</div>
-	</section>
-	<section>
-		<div class="container">
-			<div class="title">
-				<h2>
-					About Us
-				</h2>
-				<p>
-					Proin iaculis purus consequat sem cure. 
-				</p>
-			</div>
-				<div class="wrapper">
-					<div>
-						Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tempora doloremque aliquid dolores aut doloribus dolorem autem amet ratione ab, distinctio et, natus. Molestiae corporis, nemo nisi doloremque fugit praesentium maiores.
-					</div>
-					<div class="light">
-						<img src="img/about1.jpg" alt="">
-					</div>
-				</div>
-
-		</div>
-	</section>
-	<footer>
-		<div class="container">
-		
-		</div>
-	</footer>
+  <a class="skip-link" href="#work">Skip to work</a>
+    <header class="header-bar"><div class="site-header wrap">
+    <nav class="page-nav" aria-label="Main navigation">
+      <a class="pill" href="about.html">ABOUT</a>
+      <a class="pill" href="#work" aria-current="page">WORK</a>
+    </nav>
+    <a class="wordmark" href="index.html" aria-label="Alexey Biryukov — home">Alexey Biryukov</a>
+    <nav class="header-actions" aria-label="Contact and appearance">
+      <a class="pill" href="https://www.instagram.com/albirshot/" target="_blank" rel="noopener noreferrer">INSTA</a>
+      <a class="pill" href="https://t.me/albirshot" target="_blank" rel="noopener noreferrer">TELEGRAM</a>
+      <a class="pill" href="mailto:albirshot@gmail.com">EMAIL</a>
+      <button class="pill theme-toggle" type="button" aria-label="Включить светлую тему" aria-pressed="false"><span class="theme-label">F/24</span><svg class="aperture-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.4"/><g stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 10.8h6l3 5.2-3 5.2h-6L10 16Z"/><path d="M13 10.8 7.6 6.1M19 10.8 20.4 3.8M22 16l6.8-2.3M19 21.2l5.4 4.7M13 21.2l-1.4 7M10 16l-6.8 2.3"/></g></svg></button>
+    </nav>
+  </div></header>
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-visuals" aria-hidden="true">
+        <img class="hero-frame is-active" src="assets/hero-wHbSiN3iFlk.jpg" alt="" width="1280" height="720" fetchpriority="high">
+        <img class="hero-frame" src="assets/hero-M7MMdFPBB64.jpg" alt="" width="1280" height="720" decoding="async">
+        <img class="hero-frame" src="assets/hero-Ytj88xTCDbI.jpg" alt="" width="1280" height="720" decoding="async">
+        <div class="hero-video" inert><div id="hero-player"></div></div>
+      </div>
+      <div class="hero-heading"><h1 id="hero-title"><span>Alexey Biryukov</span><span>Cinematographer</span></h1></div>
+      <button class="hero-pause" type="button" aria-label="Приостановить видеофон" aria-pressed="false"><span aria-hidden="true">Ⅱ</span></button>
+    </section>
+    <section class="work-intro wrap" lang="ru"><h2>Давайте создавать<br><em>красивые вещи.</em></h2></section>
+    <section class="work wrap" id="work" aria-labelledby="work-title">
+      <h2 id="work-title" class="visually-hidden">Work</h2>
+      <div class="project-grid">
+        <article class="project">
+          <a class="project-preview" href="https://vimeo.com/1233458488" data-provider="vimeo" data-film="1233458488" data-rutube="https://rutube.ru/video/private/aabb6788e8b5fda5b6e5248a0448ae57/?p=H3BEtcC6_yDPWFb8DCey4Q" data-title="Chess and Jazz Moscow" data-year="2026" data-duration="02:17" aria-label="Play Chess and Jazz Moscow">
+            <img src="assets/chess-and-jazz.jpg" alt="Chess and Jazz Moscow — film thumbnail" width="1280" height="720" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>Chess and Jazz Moscow</span><span>02:17</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=4YC6dkQCDuA" data-provider="youtube" data-film="4YC6dkQCDuA" data-rutube="https://rutube.ru/video/private/1cbe22a475c925cf60a13aafb9dddfa8/?p=y-DmWqSn99dT0WDFzgMyrg" data-title="Тактические учения по ликвидации пожара в комплексе высотных зданий" aria-label="Play Тактические учения по ликвидации пожара в комплексе высотных зданий">
+            <img src="assets/youtube-4YC6dkQCDuA.jpg" alt="Тактические учения по ликвидации пожара в комплексе высотных зданий — film thumbnail" width="480" height="360" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>Тактические учения по ликвидации пожара в комплексе высотных зданий</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=8ewO22_iKRY" data-provider="youtube" data-film="8ewO22_iKRY" data-rutube="https://rutube.ru/video/private/145b2e53f9bdddb258f5649a69fe51ed/?p=450vq4P8IBsV1bPpIILTRw" data-title="Командно штабные учения" aria-label="Play Командно штабные учения">
+            <img src="assets/youtube-8ewO22_iKRY.jpg" alt="Командно штабные учения — film thumbnail" width="480" height="360" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>Командно штабные учения</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=RvfMjYiypB0" data-provider="youtube" data-film="RvfMjYiypB0" data-rutube="https://rutube.ru/video/private/0df0de53f3f7be9fd464f7f9368309c0/?p=f9zIJ5e1gdu_Mg3Q4zWEKA" data-title="Серьги Примадонны  Театр на Ордынке" aria-label="Play Серьги Примадонны  Театр на Ордынке">
+            <img src="assets/youtube-RvfMjYiypB0.jpg" alt="Серьги Примадонны  Театр на Ордынке — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>Серьги Примадонны  Театр на Ордынке</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=jBK-H5GsfAU" data-provider="youtube" data-film="jBK-H5GsfAU" data-rutube="https://rutube.ru/video/private/e685a7b7a64037cf6dd77be345446da7/?p=OcoLAkexvU_kjVS2_KOd3g" data-title="МосФото Видео" aria-label="Play МосФото Видео">
+            <img src="assets/youtube-jBK-H5GsfAU.jpg" alt="МосФото Видео — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>МосФото Видео</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://vimeo.com/1233450452" data-provider="vimeo" data-film="1233450452" data-title="Volleyball DLVL" data-year="2026" data-duration="04:27" aria-label="Play Volleyball DLVL">
+            <img src="assets/volleyball-dlvl.jpg" alt="Volleyball DLVL — film thumbnail" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>Volleyball DLVL</span><span>04:27</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=MxDGAXU1fJs" data-provider="youtube" data-film="MxDGAXU1fJs" data-rutube="https://rutube.ru/video/private/01af74150c84bc4d0b35ddb375cbfc64/?p=C6qCa1CqHqsPPH6d1Rp7qQ" data-title="Скорая медицинская помощь" aria-label="Play Скорая медицинская помощь">
+            <img src="assets/youtube-MxDGAXU1fJs.jpg" alt="Скорая медицинская помощь — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>Скорая медицинская помощь</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=Kdjdr97Ounc" data-provider="youtube" data-film="Kdjdr97Ounc" data-rutube="https://rutube.ru/video/private/f36e2f47695ffd7fc5e341b0f85517c5/?p=excIhNuCTGHOjn9lcdfpLQ" data-title="ЕТП Тренер по катанию на каньках" aria-label="Play ЕТП Тренер по катанию на каньках">
+            <img src="assets/youtube-Kdjdr97Ounc.jpg" alt="ЕТП Тренер по катанию на каньках — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>ЕТП Тренер по катанию на каньках</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=581XOoVloQ8" data-provider="youtube" data-film="581XOoVloQ8" data-rutube="https://rutube.ru/video/private/d359a73069ef5ddeee9867811a2e0b66/?p=20dyp3_HW7nONWx8ch7PFQ" data-title="Мастерская 12 Никиты Михалкова  Собачье Сердце" aria-label="Play Мастерская 12 Никиты Михалкова  Собачье Сердце">
+            <img src="assets/youtube-581XOoVloQ8.jpg" alt="Мастерская 12 Никиты Михалкова  Собачье Сердце — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>Мастерская 12 Никиты Михалкова  Собачье Сердце</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=wHbSiN3iFlk" data-provider="youtube" data-film="wHbSiN3iFlk" data-rutube="https://rutube.ru/video/private/25febf4910446620bc9d786a24c55bbf/?p=U-BIeTx0uq1mQ_XUshjCMw" data-title="ЕТП Балерина" aria-label="Play ЕТП Балерина">
+            <img src="assets/youtube-wHbSiN3iFlk.jpg" alt="ЕТП Балерина — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>ЕТП Балерина</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=M7MMdFPBB64" data-provider="youtube" data-film="M7MMdFPBB64" data-rutube="https://rutube.ru/video/private/19bd47d039f31091dc0e0985dc846d8e/?p=1AEmVCDjxQnPAexE1wQMzw" data-title="Трейлер  17 Мгновений весны" aria-label="Play Трейлер  17 Мгновений весны">
+            <img src="assets/youtube-M7MMdFPBB64.jpg" alt="Трейлер  17 Мгновений весны — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>Трейлер  17 Мгновений весны</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=Rg200n1icYg" data-provider="youtube" data-film="Rg200n1icYg" data-rutube="https://rutube.ru/video/private/483df549ff94e75f1e455e61a7c4a49d/?p=QvJ9oINSv2MQwTgpDSsqMg" data-title="2026 04 Моспитомец х Четвероногий друг clean" aria-label="Play 2026 04 Моспитомец х Четвероногий друг clean">
+            <img src="assets/youtube-Rg200n1icYg.jpg" alt="2026 04 Моспитомец х Четвероногий друг clean — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>2026 04 Моспитомец х Четвероногий друг clean</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=jP9729A4-Es" data-provider="youtube" data-film="jP9729A4-Es" data-rutube="https://rutube.ru/video/private/8dcbd4f981357c66004d1c467c33a785/?p=sVOQjwaQmq4W5rZ6pKxN8A" data-title="День и ночь Московского спорта" aria-label="Play День и ночь Московского спорта">
+            <img src="assets/youtube-jP9729A4-Es.jpg" alt="День и ночь Московского спорта — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>День и ночь Московского спорта</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=Ytj88xTCDbI" data-provider="youtube" data-film="Ytj88xTCDbI" data-rutube="https://rutube.ru/video/private/32f42270ee9e59f8f045b99a14c48a11/?p=cm1TxpSz3lmYAVAMEKr90A" data-title="Китайский Новый Год" aria-label="Play Китайский Новый Год">
+            <img src="assets/youtube-Ytj88xTCDbI.jpg" alt="Китайский Новый Год — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>Китайский Новый Год</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=N9-zpqrKaHE" data-provider="youtube" data-film="N9-zpqrKaHE" data-rutube="https://rutube.ru/video/private/3759f0070347d64ab1ec9d58f17653b2/?p=ioTGAdjlauFXYcukN_llHw" data-title="Фестиваль пасхальный дар" aria-label="Play Фестиваль пасхальный дар">
+            <img src="assets/youtube-N9-zpqrKaHE.jpg" alt="Фестиваль пасхальный дар — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>Фестиваль пасхальный дар</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=hL1-nxjtbCE" data-provider="youtube" data-film="hL1-nxjtbCE" data-rutube="https://rutube.ru/video/private/bc6f4e95bc87ea2ebcfb752d6208991f/?p=ApXmaSZS7fr1vLsE5POHaw" data-title="Китайский Новый 2026" aria-label="Play Китайский Новый 2026">
+            <img src="assets/youtube-hL1-nxjtbCE.jpg" alt="Китайский Новый 2026 — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>Китайский Новый 2026</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=HWIoYw4JxLo" data-provider="youtube" data-film="HWIoYw4JxLo" data-rutube="https://rutube.ru/video/private/f88860be48a16638df4d8115616889e6/?p=G0-Rt3WXgekWj7qurPYO2Q" data-title="Мосфото Сады и цветы" aria-label="Play Мосфото Сады и цветы">
+            <img src="assets/youtube-HWIoYw4JxLo.jpg" alt="Мосфото Сады и цветы — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>Мосфото Сады и цветы</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=xrHfIE2-Q1I" data-provider="youtube" data-film="xrHfIE2-Q1I" data-rutube="https://rutube.ru/video/private/7e657d75090606aa038c10db1e5f6a2d/?p=ZvldDnUotlRBvvhtGiCqYQ" data-title="Лето в Москве Анонс" aria-label="Play Лето в Москве Анонс">
+            <img src="assets/youtube-xrHfIE2-Q1I.jpg" alt="Лето в Москве Анонс — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>Лето в Москве Анонс</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=f7lTzxu-bhg" data-provider="youtube" data-film="f7lTzxu-bhg" data-rutube="https://rutube.ru/video/private/6d91cd0e0a0dbd9cb1e92a1b28c5d5fa/?p=Q-aya9E-WlhyCcC9ZBBckA" data-title="День города 2026" aria-label="Play День города 2026">
+            <img src="assets/youtube-f7lTzxu-bhg.jpg" alt="День города 2026 — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>День города 2026</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=a0kPwZIQ5Oo" data-provider="youtube" data-film="a0kPwZIQ5Oo" data-rutube="https://rutube.ru/video/private/e53bec616fb615bc53469633b048e7bd/?p=573RP7VtxP0F8BdqOVvX_g" data-title="9 Мая" aria-label="Play 9 Мая">
+            <img src="assets/youtube-a0kPwZIQ5Oo.jpg" alt="9 Мая — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>9 Мая</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=rYlFsQ6dHuI" data-provider="youtube" data-film="rYlFsQ6dHuI" data-rutube="https://rutube.ru/video/private/0befc47b116caf5035e23df297dc885c/?p=BCfP0A6JCxltBRaAWOzjuA" data-title="ТехноЛогично" aria-label="Play ТехноЛогично">
+            <img src="assets/youtube-rYlFsQ6dHuI.jpg" alt="ТехноЛогично — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>ТехноЛогично</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=fUOPJE0zx6M" data-provider="youtube" data-film="fUOPJE0zx6M" data-title="Новое направление бизнеса на СНГ рынке"  aria-label="Play Новое направление бизнеса на СНГ рынке">
+            <img src="assets/ecomartem-business.jpg" alt="Новое направление бизнеса на СНГ рынке — film thumbnail" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>Новое направление бизнеса на СНГ рынке</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=PmnHdmLfFQU" data-provider="youtube" data-film="PmnHdmLfFQU" data-rutube="https://rutube.ru/video/private/31fe67014530171b42281097db26ee18/?p=5sSMBNeGotgQFm4M6bGXyg" data-title="ЗВМ анонс катков" aria-label="Play ЗВМ анонс катков">
+            <img src="assets/youtube-PmnHdmLfFQU.jpg" alt="ЗВМ анонс катков — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>ЗВМ анонс катков</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=qm3af4rtM18" data-provider="youtube" data-film="qm3af4rtM18" data-rutube="https://rutube.ru/video/private/bd8b03e5e383067095fde0d7c242ff85/?p=BDOX9CwGEejLfaehZGAP1Q" data-title="ЗВМ Главные ледовые площадки" aria-label="Play ЗВМ Главные ледовые площадки">
+            <img src="assets/youtube-qm3af4rtM18.jpg" alt="ЗВМ Главные ледовые площадки — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>ЗВМ Главные ледовые площадки</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=AJnoLUtDah8" data-provider="youtube" data-film="AJnoLUtDah8" data-rutube="https://rutube.ru/video/private/f66799d9676664f3ad3eaad8b70ef3db/?p=ixB8H6bP12T7LofQkKtdvA" data-title="СЦ РИЛ 4 квартал 2025" aria-label="Play СЦ РИЛ 4 квартал 2025">
+            <img src="assets/youtube-AJnoLUtDah8.jpg" alt="СЦ РИЛ 4 квартал 2025 — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>СЦ РИЛ 4 квартал 2025</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=dAe_7l0Kdeo" data-provider="youtube" data-film="dAe_7l0Kdeo" data-rutube="https://rutube.ru/video/private/d059797d2a47bfb06e1b857246114d8b/?p=MZ0dpTXUqPP0J4OUl2tJ7g" data-title="Шоурил январь-февраль" aria-label="Play Шоурил январь-февраль">
+            <img src="assets/youtube-dAe_7l0Kdeo.jpg" alt="Шоурил январь-февраль — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>Шоурил январь-февраль</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=ws9kPM4HiiQ" data-provider="youtube" data-film="ws9kPM4HiiQ" data-rutube="https://rutube.ru/video/private/6681864619cf7b3d4e10383667826061/?p=0BK35uDfggP_0c42hC885w" data-title="Шоурил Март" aria-label="Play Шоурил Март">
+            <img src="assets/youtube-ws9kPM4HiiQ.jpg" alt="Шоурил Март — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>Шоурил Март</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=cTxa5Itzt1M" data-provider="youtube" data-film="cTxa5Itzt1M" data-rutube="https://rutube.ru/video/private/f9b32b4d7c0242327cdb1c14eb84ef32/?p=pqDy65H2JNWha2DMIt1UIg" data-title="СЦ РИЛ 1 квартал 2026" aria-label="Play СЦ РИЛ 1 квартал 2026">
+            <img src="assets/youtube-cTxa5Itzt1M.jpg" alt="СЦ РИЛ 1 квартал 2026 — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>СЦ РИЛ 1 квартал 2026</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=_v4Lb3MtlOE" data-provider="youtube" data-film="_v4Lb3MtlOE" data-rutube="https://rutube.ru/video/private/7c8cad5e67d6fefafc3aef70112900be/?p=USLsQSbgKliO-3b69Zr8kA" data-title="Шоурил Апрель" aria-label="Play Шоурил Апрель">
+            <img src="assets/youtube-_v4Lb3MtlOE.jpg" alt="Шоурил Апрель — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>Шоурил Апрель</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=FT0LScqz3PY" data-provider="youtube" data-film="FT0LScqz3PY" data-rutube="https://rutube.ru/video/private/06f7f3f21174cc521c35d49d7f7e005b/?p=R4_OrcSpsOGlQW2dEGuRzg" data-title="Шоурил СЦ 2 квартал 2026" aria-label="Play Шоурил СЦ 2 квартал 2026">
+            <img src="assets/youtube-FT0LScqz3PY.jpg" alt="Шоурил СЦ 2 квартал 2026 — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>Шоурил СЦ 2 квартал 2026</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=-8a1LVX_UDc" data-provider="youtube" data-film="-8a1LVX_UDc" data-rutube="https://rutube.ru/video/private/0c3d7c60b971b4723baa68e0f74ce6fe/?p=B54MbxoAZMc4B0Yqo2zz5g" data-title="Шоурил Июль" aria-label="Play Шоурил Июль">
+            <img src="assets/youtube--8a1LVX_UDc.jpg" alt="Шоурил Июль — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>Шоурил Июль</span><span>YouTube</span></span>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-preview" href="https://www.youtube.com/watch?v=mFPLT8a9l2E" data-provider="youtube" data-film="mFPLT8a9l2E" data-rutube="https://rutube.ru/video/private/988dc789e1fe3c93329d09f970b9e783/?p=8hnLAFgQa8_FS5UfXUJ7DQ" data-title="Шоурил Август" aria-label="Play Шоурил Август">
+            <img src="assets/youtube-mFPLT8a9l2E.jpg" alt="Шоурил Август — film thumbnail" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-control" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+            <span class="preview-bottom"><span>Шоурил Август</span><span>YouTube</span></span>
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+    <footer class="site-footer wrap"><span>© <span id="year">2026</span> ALEXEY BIRYUKOV</span><span>CINEMATOGRAPHER & FILM EDITOR</span><a href="#top">BACK TO TOP ↑</a></footer>
+  <dialog class="film-dialog" aria-labelledby="film-title">
+    <div class="dialog-header"><h2 id="film-title">Новое направление бизнеса на СНГ рынке</h2><button class="close-film" type="button" aria-label="Close film">CLOSE <span aria-hidden="true">×</span></button></div>
+    <div class="player-choices" role="group" aria-label="Choose video player" hidden>
+      <span class="player-label">PLAYER</span>
+      <button type="button" data-player="primary" aria-pressed="true">YouTube</button>
+      <button type="button" data-player="rutube" aria-pressed="false">RUTUBE</button>
+    </div>
+    <div class="player-shell"><p class="player-loading" role="status">Loading film…</p><div id="player-mount"></div></div>
+    <div class="dialog-footer"><span>YouTube</span><a href="https://www.youtube.com/watch?v=fUOPJE0zx6M" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>
+  </dialog>
 </body>
 </html>
